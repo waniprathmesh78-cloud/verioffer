@@ -3,8 +3,8 @@
 > **OfferTrust Problem Statement Solution**  
 > Cryptographic SHA-256 Recruitment Provenance, Zero-Knowledge Privacy Shields, Deterministic AI Forensic OCR, and Immutable Audit Trails for Campus & Lateral Hiring.
 
-[![Live Demo](https://img.shields.io/badge/Live%20Demo-Vercel%20Deployment-047857?style=for-the-badge&logo=vercel)](https://verioffer.vercel.app)
-[![Tests Passing](https://img.shields.io/badge/Vitest-100%25%20Passing-16a34a?style=for-the-badge&logo=vitest)](https://github.com/your-username/verioffer)
+[![Live Demo](https://img.shields.io/badge/Live%20Demo-Vercel%20Deployment-047857?style=for-the-badge&logo=vercel)](https://verioffer-seven.vercel.app/)
+[![Tests Passing](https://img.shields.io/badge/Vitest-100%25%20Passing-16a34a?style=for-the-badge&logo=vitest)](https://github.com/waniprathmesh78-cloud/verioffer)
 [![WCAG AA](https://img.shields.io/badge/Accessibility-WCAG%20AA%20Compliant-0d9488?style=for-the-badge)](https://www.w3.org/WAI/standards-guidelines/wcag/)
 
 ---
